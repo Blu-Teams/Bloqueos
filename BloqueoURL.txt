@@ -2192,3 +2192,5 @@ fg.microsoft.map.fastly.net
 faceapp.photo
 hosts.faceapp.photo
 rsvp.online
+cafe.exploradores.cafe
+exploradores.cafe
