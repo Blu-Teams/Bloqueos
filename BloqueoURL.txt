@@ -2196,3 +2196,4 @@ cafe.exploradores.cafe
 exploradores.cafe
 creative.bidslink.top
 pix-egi.phncdn.com.sds4.rncdn7.com
+b.root-servers.net
