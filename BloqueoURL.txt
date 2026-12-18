@@ -2200,3 +2200,6 @@ b.root-servers.net
 zagent2021.yg5sjx5kzy.com
 zagent1600.yg5sjx5kzy.com
 zagent2706.yg5sjx5kzy.com
+zagent1608.x-cdn-static.com
+zagent1622.yg5sjx5kzy.com
+zagent1625.kbz0pwvxmv.com
