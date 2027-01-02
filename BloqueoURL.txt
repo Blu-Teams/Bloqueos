@@ -2207,3 +2207,7 @@ api.phonewindow92.com
 www.spamhaus.org
 asia.pool.ntp.org
 encrypted-tbn0.gstatic.com
+enter-pverif-code.info
+cdnjsdelivr.beer
+legsotier.us
+reservedljsu1.my
